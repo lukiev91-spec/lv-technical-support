@@ -4,7 +4,8 @@ Portafolio personal de Lucas Vargas, técnico de soporte IT. Proyecto realizado 
 
 ## Sitio publicado
 
-https://lukiev91-spec.github.io/lv-technical-support/
+- Vercel: LINK_DE_VERCEL
+- GitHub Pages: https://lukiev91-spec.github.io/lv-technical-support/
 
 ## Páginas
 
@@ -16,7 +17,7 @@ https://lukiev91-spec.github.io/lv-technical-support/
 
 ## Tecnologías
 
-- HTML5 semántico
+- HTML5 semántico con SEO on-page (title, meta description y keywords únicos por página) y alt descriptivos
 - CSS3: Flexbox, CSS Grid con `grid-template-areas` y media queries (mobile-first)
 - SCSS con arquitectura en partials (`utilities/`, `base/`, `layout/`, `components/`) y `main.scss` como punto de entrada: variables, mixins, `@extend` y operadores
 - Bootstrap 5.3 (vía CDN): navbar responsiva, carousel y acordeón
@@ -28,8 +29,8 @@ https://lukiev91-spec.github.io/lv-technical-support/
 ```
 index.html
 pages/
-img/
-css/
+assets/              (imágenes y logo)
+styles/
   style.css          (CSS compilado, no se edita a mano)
 scss/
   main.scss          (único punto de entrada)
@@ -42,5 +43,5 @@ scss/
 ## Compilar el SCSS
 
 ```
-npx sass scss/main.scss css/style.css --no-source-map
+npx sass scss/main.scss styles/style.css --no-source-map
 ```
