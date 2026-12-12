@@ -4,7 +4,7 @@ Portafolio personal de Lucas Vargas, técnico de soporte IT. Proyecto realizado 
 
 ## Sitio publicado
 
-- Vercel: LINK_DE_VERCEL
+- Vercel: https://lv-technical-support.vercel.app
 - GitHub Pages: https://lukiev91-spec.github.io/lv-technical-support/
 
 ## Páginas
